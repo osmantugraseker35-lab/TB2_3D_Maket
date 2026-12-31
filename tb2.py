@@ -183,6 +183,12 @@ for k in (1, -1):                               # kok ucu dis kanadin egik yuzun
 
 ust = govde_tam ^ UZ
 alt = govde_tam ^ box([-999, -999, -999], [999, 999, ZS])
+# ayrim yuzeyi ustunde kalan kama uclari en az 0.46
+ek = ust.slice(ZS + .01).extrude(.46).translate([0, 0, ZS])
+for k in (1, -1):
+    n_ = EK*[1, k, 1]
+    ek = ek.trim_by_plane((-n_).tolist(), float(-n_ @ [0, k*YK, ZC]))
+ust = ust + ek
 ust = ust + anten(1.72, 1.268, 1.5, 1.8) + anten(2.38, 1.325, 1.3, 1.6)
 # motor arkasi: gobek halkasi oyugu
 ust = ust - (cyl((X(3.83) - .1, 0, Z(1.20)), (X(3.83) + .4, 0, Z(1.20)), 3.5)
