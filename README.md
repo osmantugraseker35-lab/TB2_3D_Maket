@@ -53,7 +53,7 @@ Parts are already in print orientation inside the STL files; do not rotate them.
 
 ## Printing
 
-- FDM, 0.4 mm nozzle, 0.12 mm layers, 3 walls, no supports.
+- FDM, 0.4 mm nozzle, 0.12 mm layers, 3 walls, supports on only for `6_pervane`, off for all other parts ([BASKI.md](BASKI.md)).
 - 1_govde_ust and 2_govde_alt at 100% infill. Otherwise the centre of gravity may shift back and the model may sit on its tail.
 - The wings print upright (66 mm tall, 3.6 mm at the thickest). At least 5 mm brim and a slow outer wall (20-30 mm/s).
 - Use a brim on the propeller, gear, wheels and pins.
@@ -158,7 +158,7 @@ Parçalar STL içinde baskı yönünde durur, döndürmeyin. Hepsi 180 x 180 x 1
 
 ## Baskı
 
-- FDM, 0,4 mm nozül, 0,12 mm katman, 3 duvar, destek yok.
+- FDM, 0,4 mm nozül, 0,12 mm katman, 3 duvar, destek yalnız `6_pervane` için açık, diğer parçalarda kapalı ([BASKI.md](BASKI.md)).
 - 1_govde_ust ve 2_govde_alt %100 dolgu. Yoksa ağırlık merkezi geriye kayıp maket kuyruğuna oturabilir.
 - Kanatlar dik basılır (66 mm yüksek, en kalın yeri 3,6 mm). En az 5 mm brim ve yavaş dış duvar (20-30 mm/s).
 - Pervane, takımlar, tekerlekler ve pimlerde brim kullanın.
