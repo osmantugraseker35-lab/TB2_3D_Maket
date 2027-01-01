@@ -107,6 +107,10 @@ The images were only viewed on screen, not downloaded.
 
 Python needs `manifold3d` and `numpy`. The lettering uses Arial Bold from Windows.
 
+## Credits
+
+Made by [osmantugraseker35-lab](https://github.com/osmantugraseker35-lab) and [Slimoo-Official](https://github.com/Slimoo-Official).
+
 ## License
 
 Code is MIT (LICENSE), models and images are CC BY 4.0 (LICENSE-MODELS).
@@ -211,6 +215,10 @@ Görseller yalnız ekranda bakıldı, indirilmedi.
     blender --background --factory-startup --python tb2_blender.py -- .
 
 Python için `manifold3d` ve `numpy` gerekir. Yazılar Windows'taki Arial Bold'dan alınır.
+
+## Emeği geçenler
+
+Yapanlar: [osmantugraseker35-lab](https://github.com/osmantugraseker35-lab) ve [Slimoo-Official](https://github.com/Slimoo-Official).
 
 ## Lisans
 
